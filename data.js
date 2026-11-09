@@ -81,7 +81,8 @@ const CUENTAS_INICIALES = [
   {"id": "aak-mexico", "empresa": "AAK México", "clasificacion": "AA", "estado": "Michoacán", "zona": "Occidente", "industria": "Bienes de Consumo", "contacto": "Lourdes Hernández", "cargo": "Americas Sustainability Manager", "telefono": "-", "correo": "lourdes.hernandez@aak.com"},
   {"id": "joper", "empresa": "JOPER", "clasificacion": "A", "estado": "Durango", "zona": "Noreste", "industria": "Construcción", "contacto": "Luis González", "cargo": "Gerente de Ventas", "telefono": "87 1795 9659", "correo": "-"},
   {"id": "flex", "empresa": "Flex", "clasificacion": "AAA", "estado": "Jalisco", "zona": "Occidente", "industria": "Manufactura", "contacto": "Alan Peña", "cargo": "Program Management Manager", "telefono": "33 3200 6783", "correo": "alan.pena@flex.com"},
-  {"id": "radial-llantas", "empresa": "Radial Llantas", "clasificacion": "AA", "estado": "Jalisco", "zona": "Occidente", "industria": "Autopartes", "contacto": "Pablo González Luna", "cargo": "Director Comercial", "telefono": "33 3578 6729", "correo": "pablo.gonzalezluna@radial.com.mx"}
+  {"id": "radial-llantas", "empresa": "Radial Llantas", "clasificacion": "AA", "estado": "Jalisco", "zona": "Occidente", "industria": "Autopartes", "contacto": "Pablo González Luna", "cargo": "Director Comercial", "telefono": "33 3578 6729", "correo": "pablo.gonzalezluna@radial.com.mx"},
+  {"id": "agrogonzamex", "empresa": "Agrogonzámex", "clasificacion": "AAA", "estado": "Jalisco", "zona": "Occidente", "industria": "Agronegocio", "contacto": "Ignacio González", "cargo": "Director Ejecutivo", "telefono": "-", "correo": "ignacioa@agrogonzamex.com"}
 ];
 
 /* =====================================================================
@@ -124,17 +125,18 @@ const LISTA_PRIORITARIA = [
   'tajin',                      // 22. Tajín
   'frutas-finas-de-tancitaro',  // 23. Frutas Finas de Tancítaro
   'grupo-premier-de-occidente', // 24. Grupo Premier de Occidente
-  'plastic-trends',             // 25. Plastic Trends
-  'natura-biofoods',            // 26. Natura BioFoods
-  'el-gran-chaparral',          // 27. El Gran Chaparral
-  'el-cuatro',                  // 28. El Cuatro
-  'alipec',                     // 29. Alipec
-  'price-shoes',                // 30. Price Shoes
-  'grupo-tron',                 // 31. Grupo TRON
-  'motsa-montacargas',          // 32. Motsa Montacargas
-  'limones-monica',             // 33. Limones Mónica
-  'latin-berry-plants',         // 34. Latin Berry Plants
-  'global-frut',                // 35. Global Frut
-  'grupo-ginez',                // 36. Grupo Ginez
-  'super-kiosko'                // 37. Kiosko (Super Kiosko)
+  'agrogonzamex',               // 25. Agrogonzámex
+  'plastic-trends',             // 26. Plastic Trends
+  'natura-biofoods',            // 27. Natura BioFoods
+  'el-gran-chaparral',          // 28. El Gran Chaparral
+  'el-cuatro',                  // 29. El Cuatro
+  'alipec',                     // 30. Alipec
+  'price-shoes',                // 31. Price Shoes
+  'grupo-tron',                 // 32. Grupo TRON
+  'motsa-montacargas',          // 33. Motsa Montacargas
+  'limones-monica',             // 34. Limones Mónica
+  'latin-berry-plants',         // 35. Latin Berry Plants
+  'global-frut',                // 36. Global Frut
+  'grupo-ginez',                // 37. Grupo Ginez
+  'super-kiosko'                // 38. Kiosko (Super Kiosko)
 ];
