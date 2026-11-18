@@ -82,7 +82,8 @@ const CUENTAS_INICIALES = [
   {"id": "joper", "empresa": "JOPER", "clasificacion": "A", "estado": "Durango", "zona": "Noreste", "industria": "Construcción", "contacto": "Luis González", "cargo": "Gerente de Ventas", "telefono": "87 1795 9659", "correo": "-"},
   {"id": "flex", "empresa": "Flex", "clasificacion": "AAA", "estado": "Jalisco", "zona": "Occidente", "industria": "Manufactura", "contacto": "Alan Peña", "cargo": "Program Management Manager", "telefono": "33 3200 6783", "correo": "alan.pena@flex.com"},
   {"id": "radial-llantas", "empresa": "Radial Llantas", "clasificacion": "AA", "estado": "Jalisco", "zona": "Occidente", "industria": "Autopartes", "contacto": "Pablo González Luna", "cargo": "Director Comercial", "telefono": "33 3578 6729", "correo": "pablo.gonzalezluna@radial.com.mx"},
-  {"id": "agrogonzamex", "empresa": "Agrogonzámex", "clasificacion": "AAA", "estado": "Jalisco", "zona": "Occidente", "industria": "Agronegocio", "contacto": "Ignacio González", "cargo": "Director Ejecutivo", "telefono": "-", "correo": "ignacioa@agrogonzamex.com"}
+  {"id": "agrogonzamex", "empresa": "Agrogonzámex", "clasificacion": "AAA", "estado": "Jalisco", "zona": "Occidente", "industria": "Agronegocio", "contacto": "Ignacio González", "cargo": "Director Ejecutivo", "telefono": "-", "correo": "ignacioa@agrogonzamex.com"},
+  {"id": "aceros-ocotlan", "empresa": "Aceros Ocotlán", "clasificacion": "AAA", "estado": "Jalisco", "zona": "Occidente", "industria": "Acero", "contacto": "Enrique Fidel Estrada", "cargo": "CEO", "telefono": "-", "correo": "adireccion@acerosocotlan.mx"}
 ];
 
 /* =====================================================================
@@ -138,5 +139,6 @@ const LISTA_PRIORITARIA = [
   'latin-berry-plants',         // 35. Latin Berry Plants
   'global-frut',                // 36. Global Frut
   'grupo-ginez',                // 37. Grupo Ginez
-  'super-kiosko'                // 38. Kiosko (Super Kiosko)
+  'super-kiosko',               // 38. Kiosko (Super Kiosko)
+  'aceros-ocotlan'              // 39. Aceros Ocotlán
 ];
