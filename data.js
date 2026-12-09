@@ -83,7 +83,12 @@ const CUENTAS_INICIALES = [
   {"id": "flex", "empresa": "Flex", "clasificacion": "AAA", "estado": "Jalisco", "zona": "Occidente", "industria": "Manufactura", "contacto": "Alan Peña", "cargo": "Program Management Manager", "telefono": "33 3200 6783", "correo": "alan.pena@flex.com"},
   {"id": "radial-llantas", "empresa": "Radial Llantas", "clasificacion": "AA", "estado": "Jalisco", "zona": "Occidente", "industria": "Autopartes", "contacto": "Pablo González Luna", "cargo": "Director Comercial", "telefono": "33 3578 6729", "correo": "pablo.gonzalezluna@radial.com.mx"},
   {"id": "agrogonzamex", "empresa": "Agrogonzámex", "clasificacion": "AAA", "estado": "Jalisco", "zona": "Occidente", "industria": "Agronegocio", "contacto": "Ignacio González", "cargo": "Director Ejecutivo", "telefono": "-", "correo": "ignacioa@agrogonzamex.com"},
-  {"id": "aceros-ocotlan", "empresa": "Aceros Ocotlán", "clasificacion": "AAA", "estado": "Jalisco", "zona": "Occidente", "industria": "Acero", "contacto": "Enrique Fidel Estrada", "cargo": "CEO", "telefono": "-", "correo": "adireccion@acerosocotlan.mx"}
+  {"id": "aceros-ocotlan", "empresa": "Aceros Ocotlán", "clasificacion": "AAA", "estado": "Jalisco", "zona": "Occidente", "industria": "Acero", "contacto": "Enrique Fidel Estrada", "cargo": "CEO", "telefono": "-", "correo": "adireccion@acerosocotlan.mx"},
+  {"id": "manpower", "empresa": "Manpower", "clasificacion": "AAA", "estado": "Ciudad de México", "zona": "Metro", "industria": "Servicios Corporativos", "contacto": "Aldo del Oso", "cargo": "CFO", "telefono": "55 1434 3595", "correo": "adeloso@manpower.com.mx"},
+  {"id": "coliman", "empresa": "Coliman", "clasificacion": "AAA", "estado": "Colima", "zona": "Occidente", "industria": "Agronegocio", "contacto": "Jorge Aguilar Jr.", "cargo": "CEO", "telefono": "-", "correo": "jorge.aguilar.jr@coliman.com"},
+  {"id": "sicarfarms", "empresa": "SiCarFarms", "clasificacion": "AAA", "estado": "Colima", "zona": "Occidente", "industria": "Agronegocio", "contacto": "Daniel Gudiño", "cargo": "CEO", "telefono": "-", "correo": "daniel_gudino@sicar.com.mx"},
+  {"id": "tropical-organic-growers", "empresa": "Tropical Organic Growers", "clasificacion": "A", "estado": "Colima", "zona": "Occidente", "industria": "Agronegocio", "contacto": "Rolo Leyton", "cargo": "CEO", "telefono": "55 4180 5763", "correo": "rleyton@togrowers.com"},
+  {"id": "grupo-bodesa", "empresa": "Grupo Bodesa", "clasificacion": "AA", "estado": "Colima", "zona": "Occidente", "industria": "Retail", "contacto": "Salvador Alanís", "cargo": "CEO", "telefono": "-", "correo": "salvador.alanis@lamarina.com.mx"}
 ];
 
 /* =====================================================================
@@ -102,43 +107,50 @@ const CUENTAS_INICIALES = [
    ===================================================================== */
 
 const LISTA_PRIORITARIA = [
-  'pastelerias-marisa',         //  1. Pastelerías Marisa
-  'bansi',                      //  2. Bansí
-  'norjal',                     //  3. Norjal
-  'toyo-foods',                 //  4. Toyo Foods
-  'agrana',                     //  5. Agrana
-  'hortifrut',                  //  6. Hortifrut
-  'productos-de-trigo',         //  7. Productos de Trigo
-  'gpa',                        //  8. GPA (General de Productos para el Agua)
-  'oleofinos',                  //  9. Oleofinos
-  'grupo-vida',                 // 10. Grupo Vida
-  'pisa',                       // 11. PiSA
-  'grupo-urrea',                // 12. Grupo URREA
-  'alianza-team',               // 13. Alianza Team
-  'fantasias-miguel',           // 14. Fantasías Miguel
-  'banco-base',                 // 15. Banco Base
-  'karey-alimentos',            // 16. Karey Alimentos
-  'aak-mexico',                 // 17. AAK México
-  'joper',                      // 18. JOPER
-  'flex',                       // 19. Flex
-  'radial-llantas',             // 20. Radial Llantas
-  'mexicomm',                   // 21. Mexicomm
-  'tajin',                      // 22. Tajín
-  'frutas-finas-de-tancitaro',  // 23. Frutas Finas de Tancítaro
+  'pastelerias-marisa', //  1. Pastelerías Marisa
+  'bansi', //  2. Bansí
+  'norjal', //  3. Norjal
+  'toyo-foods', //  4. Toyo Foods
+  'agrana', //  5. Agrana
+  'hortifrut', //  6. Hortifrut
+  'productos-de-trigo', //  7. Productos de Trigo
+  'gpa', //  8. GPA (General de Productos para el Agua)
+  'oleofinos', //  9. Oleofinos
+  'grupo-vida', // 10. Grupo Vida
+  'pisa', // 11. PiSA
+  'grupo-urrea', // 12. Grupo URREA
+  'alianza-team', // 13. Alianza Team
+  'fantasias-miguel', // 14. Fantasías Miguel
+  'banco-base', // 15. Banco Base
+  'karey-alimentos', // 16. Karey Alimentos
+  'aak-mexico', // 17. AAK México
+  'joper', // 18. JOPER
+  'flex', // 19. Flex
+  'radial-llantas', // 20. Radial Llantas
+  'mexicomm', // 21. Mexicomm
+  'tajin', // 22. Tajín
+  'frutas-finas-de-tancitaro', // 23. Frutas Finas de Tancítaro
   'grupo-premier-de-occidente', // 24. Grupo Premier de Occidente
-  'agrogonzamex',               // 25. Agrogonzámex
-  'plastic-trends',             // 26. Plastic Trends
-  'natura-biofoods',            // 27. Natura BioFoods
-  'el-gran-chaparral',          // 28. El Gran Chaparral
-  'el-cuatro',                  // 29. El Cuatro
-  'alipec',                     // 30. Alipec
-  'price-shoes',                // 31. Price Shoes
-  'grupo-tron',                 // 32. Grupo TRON
-  'motsa-montacargas',          // 33. Motsa Montacargas
-  'limones-monica',             // 34. Limones Mónica
-  'latin-berry-plants',         // 35. Latin Berry Plants
-  'global-frut',                // 36. Global Frut
-  'grupo-ginez',                // 37. Grupo Ginez
-  'super-kiosko',               // 38. Kiosko (Super Kiosko)
-  'aceros-ocotlan'              // 39. Aceros Ocotlán
+  'agrogonzamex', // 25. Agrogonzámex
+  'plastic-trends', // 26. Plastic Trends
+  'natura-biofoods', // 27. Natura BioFoods
+  'el-gran-chaparral', // 28. El Gran Chaparral
+  'el-cuatro', // 29. El Cuatro
+  'alipec', // 30. Alipec
+  'price-shoes', // 31. Price Shoes
+  'grupo-tron', // 32. Grupo TRON
+  'motsa-montacargas', // 33. Motsa Montacargas
+  'limones-monica', // 34. Limones Mónica
+  'latin-berry-plants', // 35. Latin Berry Plants
+  'global-frut', // 36. Global Frut
+  'grupo-ginez', // 37. Grupo Ginez
+  'super-kiosko', // 38. Kiosko (Super Kiosko)
+  'aceros-ocotlan', // 39. Aceros Ocotlán
+  'manpower', // 40. Manpower
+  'grupo-avicola-quinones', // 41. Grupo Avícola Quiñones
+  'coliman', // 42. Coliman
+  'sicarfarms', // 43. SiCarFarms
+  'tropical-organic-growers', // 44. Tropical Organic Growers
+  'grupo-bodesa', // 45. Grupo Bodesa
+  'sesajal', // 46. Sesajal
 ];
